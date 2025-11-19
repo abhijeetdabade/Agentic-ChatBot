@@ -1,0 +1,29 @@
+# Core environment and utilities
+python-dotenv
+setuptools
+wheel
+
+# LangChain core and integrations
+langchain
+langchain-groq
+langchain-huggingface
+langchain-community
+
+# Vector database and embeddings
+faiss-cpu
+sentence-transformers
+
+# Document loaders and parsers
+pypdf2
+
+# CrewAI (agentic framework)
+crewai  
+crewai-tools
+
+# Optional — for data processing and debugging
+numpy
+pandas
+tqdm
+
+# Optional — for Gemini integration (if using Google Generative AI)
+google-generativeai
